@@ -1,0 +1,7 @@
+package com.tcs.training;
+
+public interface Drawable {
+	
+	
+	public abstract void draw(int x, int y, int widhth, int height);
+}

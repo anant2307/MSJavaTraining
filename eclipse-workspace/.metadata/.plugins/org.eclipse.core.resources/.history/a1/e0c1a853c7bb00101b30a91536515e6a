@@ -1,0 +1,20 @@
+package com.tcs.strings;
+
+public class TestWrappers {
+	public static void main(String[] args) {
+		
+		int i = new Integer(100); //Boxing
+		Integer j = i;            //Unboxing
+		
+		Integer k = new Integer(200);
+		
+		int m = k;
+		
+		int l = 10;
+		k = l;
+		
+		
+		
+		
+	}
+}

@@ -1,0 +1,23 @@
+package com.tcs.collections;
+
+import java.util.PriorityQueue;
+
+public class TestPQ {
+	
+	public static void main(String[] args) {
+		
+		PriorityQueue<Integer> pQueue = new PriorityQueue<>();
+		
+		pQueue.offer(Integer.valueOf(2));
+		pQueue.offer(Integer.valueOf(7));
+		pQueue.offer(Integer.valueOf(1));
+		pQueue.offer(Integer.valueOf(6));
+		pQueue.offer(Integer.valueOf(3));
+		pQueue.offer(Integer.valueOf(5));
+		pQueue.offer(Integer.valueOf(8));
+		System.out.println(pQueue);
+		
+		
+	}
+
+}

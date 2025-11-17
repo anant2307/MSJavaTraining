@@ -1,0 +1,10 @@
+package com.training.tcs.threads;
+
+public class TestThread2 {
+	public static void main(String[] args) {
+		
+		System.out.println("stated main thread");
+		System.out.println(Thread.currentThread().getPriority());
+		System.out.println("Exiting main....");
+	}
+}

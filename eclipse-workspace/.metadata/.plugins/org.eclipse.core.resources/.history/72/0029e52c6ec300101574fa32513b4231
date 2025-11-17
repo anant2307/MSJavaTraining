@@ -1,0 +1,22 @@
+package com.tcs.collections;
+
+import java.util.LinkedHashSet;
+
+public class TestLHS {
+	
+	public static void main(String[] args) {
+		
+		LinkedHashSet<Integer> numberSet = new LinkedHashSet<>();
+		
+		numberSet.add(Integer.valueOf(10));
+		numberSet.add(Integer.valueOf(12));
+		numberSet.add(Integer.valueOf(15));
+		numberSet.add(Integer.valueOf(17));
+		numberSet.add(Integer.valueOf(19));
+		numberSet.add(Integer.valueOf(2));
+		numberSet.add(Integer.valueOf(4));
+		numberSet.add(Integer.valueOf(8));
+		
+	}
+
+}

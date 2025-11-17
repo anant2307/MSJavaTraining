@@ -1,0 +1,15 @@
+package com.tcs.strings;
+
+public class TestStringBudffer {
+	public static void main(String[] args) {
+		StringBuffer buf = new StringBuffer("Wlecome to Java");
+		
+		System.out.println("Length: "+ buf.length());
+		System.out.println("Capacity: "+ buf.capacity());
+		
+		buf.append("2025 Edition");
+		
+		System.out.println("Length: "+ buf.length());
+		System.out.println("Capacity: "+ buf.capacity());
+	}
+}

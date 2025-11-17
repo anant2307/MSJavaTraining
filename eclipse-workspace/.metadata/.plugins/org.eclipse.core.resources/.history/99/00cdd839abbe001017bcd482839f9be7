@@ -1,0 +1,10 @@
+package com.training.practice;
+
+public class FinalRunning {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

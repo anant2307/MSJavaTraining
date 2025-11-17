@@ -1,0 +1,15 @@
+package com.training.sync;
+
+public class SequenceId {
+	
+	private int serialId;
+	
+	public void increment() {
+		serialId++;
+		//System.out.println(this.serialId);
+	}
+	
+	public int getSerialId() {
+		return this.serialId;
+	}
+}

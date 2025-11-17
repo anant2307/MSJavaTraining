@@ -1,0 +1,76 @@
+package com.training.collection;
+
+import java.util.HashMap;
+
+public class TestMapEmp {
+	public static String sqlReadder(String sql, HashMap<Integer, Employee> empMap) {
+		String[] words = sql.split(" ");
+		String selectField = words[1]; 
+		String condition = words[words.length - 1];
+
+
+		String[] conditionParts = words[words.length - 2].split("="); 
+		String conditionKey = conditionParts[0];
+		String conditionValue = conditionParts[1];
+
+		StringBuilder result = new StringBuilder();
+
+		if (conditionKey.equalsIgnoreCase("empno")) {
+			int empNo = Integer.parseInt(conditionValue);
+			Employee emp = empMap.get(empNo);
+			if (emp != null) {
+				if (selectField.equals("*")) {
+					result.append(emp.toString());
+				} else if (selectField.equalsIgnoreCase("salary")) {
+					result.append(emp.getSalary());
+				} else if (selectField.equalsIgnoreCase("name")) {
+					result.append(emp.getName());
+				}
+			}
+		} else if (conditionKey.equalsIgnoreCase("name")) {
+			for (Employee emp : empMap.values()) {
+				if (emp.getName().equalsIgnoreCase(conditionValue)) {
+					if (selectField.equals("*")) {
+						result.append(emp.toString());
+					} else if (selectField.equalsIgnoreCase("salary")) {
+						result.append(emp.getSalary());
+					} else if (selectField.equalsIgnoreCase("empno")) {
+						result.append(emp.getEmpnoi());
+					}
+				}
+			}
+		}
+
+		return result.toString();
+	}
+
+
+	public static void main(String[] args) {
+
+		HashMap<Integer, Employee> empMap = new HashMap<>();
+
+		Employee e6 = new Employee(110, "Priya Sharma", 75000);
+		Employee e7 = new Employee(111, "Rahul Verma", 82000);
+		Employee e8 = new Employee(112, "Sneha Kapoor", 95000);
+		Employee e9 = new Employee(113, "Vikram Singh", 67000);
+		Employee e10 = new Employee(114, "Meera Nair", 88000);
+
+		empMap.put(e6.getEmpnoi(), e6);
+		empMap.put(e7.getEmpnoi(), e7);
+		empMap.put(e8.getEmpnoi(), e8);
+		empMap.put(e9.getEmpnoi(), e9);
+		empMap.put(e10.getEmpnoi(), e10);
+
+//		System.out.println(empMap.size());
+//		System.out.println(empMap);
+
+		String sql1 = "select * from empMap where name=Priya Sharma";
+		String sql2 = "select * empMap where  empno=113";
+		String sql3 = "select salary empMap where  empno=111";
+		
+		System.out.println(sqlReadder(sql1,empMap));
+
+	}
+
+
+}

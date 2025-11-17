@@ -1,0 +1,49 @@
+package com.training.collection;
+
+
+public class Employee {
+	
+	private int empnoi;
+	private String name;
+	private double salary;
+	
+	
+	public Employee() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	
+	public Employee(int empnoi, String name, double salary) {
+		super();
+		this.empnoi = empnoi;
+		this.name = name;
+		this.salary = salary;
+	}
+
+	public int getEmpnoi() {
+		return empnoi;
+	}
+	public void setEmpnoi(int empnoi) {
+		this.empnoi = empnoi;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public double getSalary() {
+		return salary;
+	}
+	public void setSalary(double salary) {
+		this.salary = salary;
+	}
+
+	@Override
+	public String toString() {
+		return "Employee [empnoi=" + empnoi + ", name=" + name + ", salary=" + salary + "]";
+	}
+	
+	
+	
+}

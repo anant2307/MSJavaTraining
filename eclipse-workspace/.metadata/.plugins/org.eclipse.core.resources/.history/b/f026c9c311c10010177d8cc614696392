@@ -1,0 +1,19 @@
+package com.training.collection;
+
+import java.util.HashSet;
+
+public class TestHashSet {
+	
+	public static void main(String[] args) {
+		
+		HashSet<Integer> ids = new HashSet<>();
+		ids.add(10);
+		ids.add(20);
+		ids.add(30);
+		ids.add(10);
+		ids.add(null);
+		ids.add(null);
+		ids.add(null);
+	}
+
+}

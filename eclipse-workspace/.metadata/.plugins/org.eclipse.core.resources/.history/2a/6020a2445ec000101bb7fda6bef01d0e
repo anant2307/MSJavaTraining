@@ -1,0 +1,17 @@
+package com.tcs.interthreadcom;
+
+public class TestProducerConsumer {
+
+	public static void main(String[] args) {
+		
+		Inventory inventory = new Inventory();
+		Inventory inventory1 = new Inventory();
+		
+		ProducerThread p = new ProducerThread("Producer",inventory);
+		ConsumerThread c = new ConsumerThread("Consumer",inventory1);
+		p.start();
+		c.start();
+		
+	}
+
+}

@@ -1,0 +1,14 @@
+package com.tcs.strings;
+
+public class TestStrings2 {
+	public static void main(String[] args) {
+		
+		//strings are immutable in java -  Ubuquitous
+		//can we write an immutable class in java ? Yes
+		
+		String str = new String("Hello world");
+		String str1 = str.replace("world", "java");
+		System.out.println(str);
+		System.out.println(str1);
+	}
+}

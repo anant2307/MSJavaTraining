@@ -1,0 +1,45 @@
+package com.training.collection;
+
+import java.util.HashMap;
+import java.util.Set;
+
+public class TestMap {
+
+	public static void main(String[] args) {
+
+		// Associated arrays or Dictionary
+
+		HashMap<String, String> cc = new HashMap<>();
+
+		cc.put("India", "New Delhi");
+		cc.put("USA", "Washington DC");
+		cc.put("Japan", "Tokyo");
+		cc.put("China", "Bijing");
+
+		System.out.println(cc.size());
+		System.out.println(cc);
+
+		String capital = cc.put("India", "New Delhi");
+		System.out.println(capital);
+
+		capital = cc.put("Germany", "Hmaburg");
+		System.out.println(capital);
+
+		System.out.println(cc.get("India"));
+
+		cc.put(null, null);
+		System.out.println(cc.size());
+		cc.put(null, null);
+		System.out.println(cc.size());
+		System.out.println(cc);
+
+		// Map view key , value and key value
+		
+		Set<String> keys = cc.keySet();
+		
+		for(String key : keys) {
+			System.out.println(key);
+		}
+
+	}
+}

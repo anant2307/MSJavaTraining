@@ -1,0 +1,15 @@
+package com.tcs.training;
+
+public class Demo {
+	
+	private static String connection;
+	
+	
+	public static void setConnection(String s) {
+	      connection = s;
+		
+	}
+	public static String getConnection() {
+		return connection;
+	}
+}

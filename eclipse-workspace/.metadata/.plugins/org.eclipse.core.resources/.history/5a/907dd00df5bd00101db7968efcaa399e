@@ -1,0 +1,11 @@
+package com.tcs.training;
+
+public enum Fruit {
+	APPLE("Shimla"),MANGO("Kashmir"),BANANA("MUJAFARPOOR");
+	
+	private String origin;
+	
+	private Fruit(String origin) {
+		this.origin = origin;
+	}
+}

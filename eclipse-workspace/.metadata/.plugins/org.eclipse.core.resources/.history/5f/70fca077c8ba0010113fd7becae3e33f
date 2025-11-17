@@ -1,0 +1,29 @@
+package com.tcs.training;
+
+public class Rectangle implements Shape {
+
+	@Override
+	public void draw(int x, int y, int widhth, int height) {
+	
+
+	}
+
+	@Override
+	public double area() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public double parimeter() {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+
+	@Override
+	public String shapeName() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

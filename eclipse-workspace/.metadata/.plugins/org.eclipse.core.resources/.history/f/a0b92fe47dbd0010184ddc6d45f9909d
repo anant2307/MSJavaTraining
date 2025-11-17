@@ -1,0 +1,31 @@
+package com.tcs.practice;
+
+import java.util.Optional;
+
+public class UserRegistration implements LoginMethods {
+
+	@Override
+	public void signUp(User user) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public void passwordStrength(String password) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public Optional<User> userValidation(String username, String password) {
+		// TODO Auto-generated method stub
+		return Optional.empty();
+	}
+
+	@Override
+	public boolean isPresent(String userName) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+}

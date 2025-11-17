@@ -1,0 +1,10 @@
+package com.training.sync;
+
+public class FileClient {
+
+	private String name;
+	
+	public FileClient(String name) {
+		this.name = name;
+	}
+}

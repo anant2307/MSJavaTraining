@@ -1,0 +1,24 @@
+package com.tcs.training;
+
+import javax.security.auth.login.AccountNotFoundException;
+
+public class UPI extends Thread {
+	int accountNumber;
+	double balance;
+	Bank b ;
+	public UPI(int accountNumber,double balance,Bank b) {
+		this.accountNumber = accountNumber;
+		this.balance = balance;
+		this.b = b;
+	}
+	
+	@Override
+	public void run() {
+		try {
+			b.withdraw(accountNumber, accountNumber);
+		} catch (AccountNotFoundException e) {
+		
+			e.printStackTrace();
+		}
+	}
+}

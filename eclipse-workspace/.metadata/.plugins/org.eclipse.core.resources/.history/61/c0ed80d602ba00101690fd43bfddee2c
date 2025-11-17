@@ -1,0 +1,30 @@
+package com.tcs.training;
+
+public class Demo {
+	
+	private static String connection;
+	
+	
+	public static void setConnection(String s) {
+	      connection = s;
+		
+	}
+	public static String getConnection() {
+		return connection;
+	}
+	
+	
+	static {
+		connection = "Initial COnnection";
+		System.out.println("from anonmous static block");		
+	}
+	
+	{
+		System.out.println("from anonmous non static block");
+	}
+	
+	
+	//static methods can't access the non static methods or any variables 
+	//static members are allocated memory during class being used or created (every class loaded by java class loader when they are used or reference first time in the main or some other methods)
+	// the instance members are allocated memory only when the object of the class is created i.e the reason why static methods can't access the instance variable or methods
+}

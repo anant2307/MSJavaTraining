@@ -1,0 +1,51 @@
+package com.training.collection;
+
+
+import java.util.HashSet;
+import java.util.TreeSet;
+
+
+public class TestHashSetEmp {
+	
+	public static void main(String[] args) {
+		
+		String s1 = "FB";
+		String s2 = "Ea";
+		boolean result = s1.equals(s2);
+		
+		System.out.println(result);
+		result = s1.hashCode() == s2.hashCode();
+		System.out.println(s1.hashCode());
+		System.out.println(s2.hashCode());
+		System.out.println("hashcode: "+result);
+		
+		byte bytes[] = s1.getBytes();
+		int h1 = 1;
+		for(byte b : bytes) {
+			
+			h1 *= b*32;
+		}
+		byte bytes2[] = s2.getBytes();
+		int h2 = 1;
+		for(byte b : bytes2) {
+			
+			h2 *= b*32;
+		}
+		result = h1==h2;
+		System.out.println("h1==h2: "+ result);
+		
+		System.out.println("===================================================");
+	
+		
+		
+		TreeSet<String> ts = new TreeSet<>();
+		ts.add("Hellow");
+		ts.add("World");
+		ts.add("Anant");
+		ts.add("Computer");
+		
+		System.out.println(ts);
+		
+	
+	}
+}

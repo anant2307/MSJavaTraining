@@ -1,0 +1,44 @@
+package com.training.tcs;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+
+public class AllProblems {
+	
+	static void m() throws ArithmeticException {
+		
+		throw new ArithmeticException("from m()");
+	}
+    static void m1() {
+        try {
+			FileInputStream fs = new FileInputStream("file.txt");
+			System.out.println("m1()");
+		} catch (FileNotFoundException e) {
+			
+			e.printStackTrace();
+		}
+        
+
+        System.out.println("m1() exited normally");
+
+    }
+    
+    static void m2() throws FileNotFoundException {
+    	System.out.println("m2()");
+		FileInputStream fs = new FileInputStream("file.txt");
+		
+		
+
+        System.out.println("m2() exited normally");
+
+    }
+    
+    
+
+    public static void main(String[] args) {
+       // m();
+        m1();
+        m2();
+
+    }
+}

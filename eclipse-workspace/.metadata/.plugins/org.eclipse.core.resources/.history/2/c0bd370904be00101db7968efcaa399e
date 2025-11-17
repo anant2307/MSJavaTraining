@@ -1,0 +1,26 @@
+package com.tcs.training.sealeddemo;
+
+sealed class Reader permits PDFReaders, Scanner,EXELReader  {
+	
+	
+}
+
+
+non-sealed class Scanner extends Reader {
+	
+}
+
+final class PDFReaders extends Reader {
+	
+}
+
+sealed class EXELReader extends Reader permits XLSReader,XLSXReader{
+	
+}
+
+final class XLSReader extends EXELReader{
+	
+}
+final class XLSXReader extends EXELReader{
+	
+}

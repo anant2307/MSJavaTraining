@@ -1,0 +1,22 @@
+package com.training.collection;
+
+
+import java.util.HashMap;
+
+public class TestMap {
+	
+	public static void main(String[] args) {
+		
+		HashMap<String,String> cc = new HashMap<>();
+		
+		cc.put("India", "New Delhi");
+		cc.put("USA", "Washington DC");
+		cc.put("Japan", "Tokyo");
+		cc.put("China", "Bijing");
+		
+		System.out.println(cc.size());
+		System.out.println(cc);
+		
+		
+	}
+}

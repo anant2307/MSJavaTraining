@@ -1,0 +1,28 @@
+package com.training.collection;
+
+import java.util.HashMap;
+
+public class TestMapEmp {
+	
+	public static void main(String[] args) {
+		
+		HashMap<Integer,Employee> empMap = new HashMap<>();
+		
+		Employee e6 = new Employee(110, "Priya Sharma", 75000);
+		Employee e7 = new Employee(111, "Rahul Verma", 82000);
+		Employee e8 = new Employee(112, "Sneha Kapoor", 95000);
+		Employee e9 = new Employee(113, "Vikram Singh", 67000);
+		Employee e10 = new Employee(114, "Meera Nair", 88000);
+		
+		empMap.put(e6.getEmpnoi(), e6);
+		empMap.put(e7.getEmpnoi(), e7);
+		empMap.put(e8.getEmpnoi(), e8);
+		empMap.put(e9.getEmpnoi(), e9);
+		empMap.put(e10.getEmpnoi(), e10);
+		
+		System.out.println(empMap.size());
+		System.out.println(empMap);
+
+	}
+
+}

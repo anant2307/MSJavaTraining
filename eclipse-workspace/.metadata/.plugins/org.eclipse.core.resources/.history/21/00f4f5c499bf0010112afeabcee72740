@@ -1,0 +1,12 @@
+package com.training.sync;
+
+public class DBClient {
+
+	private String name;
+	private SequenceId sid;
+	
+	public DBClient(String name,SequenceId sid) {
+		this.name = name;
+		this.sid = sid;
+	}
+}

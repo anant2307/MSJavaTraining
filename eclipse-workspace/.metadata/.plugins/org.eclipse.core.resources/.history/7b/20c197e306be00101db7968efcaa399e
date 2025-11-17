@@ -1,0 +1,5 @@
+package com.tcs.training.records;
+
+public record Employee(int empno,String empname,double empslary) {
+	
+}

@@ -1,0 +1,30 @@
+package com.training.tcs;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+
+public class AllProblems {
+	
+	static void m() throws ArithmeticException {
+		System.out.println("m()");
+		throw new ArithmeticException("from m()");
+	}
+    static void m1() {
+        try {
+			FileInputStream fs = new FileInputStream("file.txt");
+		} catch (FileNotFoundException e) {
+			System.out.println("m1()");
+			e.printStackTrace();
+		}
+        
+
+        System.out.println("m1() exited normally");
+
+    }
+
+    static void main(String[] args) {
+        m();
+        m1();
+
+    }
+}

@@ -1,0 +1,12 @@
+package com.training.sync;
+
+public class FileClient {
+
+	private String name;
+	private SequenceId sid;
+	
+	public FileClient(String name,SequenceId sid) {
+		this.name = name;
+		this.sid = sid;
+	}
+}

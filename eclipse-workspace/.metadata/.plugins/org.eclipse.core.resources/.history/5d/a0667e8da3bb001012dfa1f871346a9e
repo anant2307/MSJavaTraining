@@ -1,0 +1,26 @@
+package com.tcs.strings;
+
+public class TestStringBudffer {
+	public static void main(String[] args) {
+		StringBuffer buf = new StringBuffer("Wlecome to Java");
+		
+		System.out.println("Length: "+ buf.length());
+		System.out.println("Capacity: "+ buf.capacity());
+		
+		buf.append(" 2025 Edition");
+		System.out.println("Length: "+ buf.length());
+		System.out.println("Capacity: "+ buf.capacity());
+		
+		buf.setLength(80);
+		buf.insert(11, "25th");
+		System.out.println("Length: "+ buf.length());
+		System.out.println("Capacity: "+ buf.capacity());
+		
+		System.out.println(buf);
+		
+		StringBuffer sb = new StringBuffer("Today is Friday");
+		sb.replace(sb.indexOf("F"), sb.length(), "Fryday");
+		System.out.println(sb);
+		
+	}
+}

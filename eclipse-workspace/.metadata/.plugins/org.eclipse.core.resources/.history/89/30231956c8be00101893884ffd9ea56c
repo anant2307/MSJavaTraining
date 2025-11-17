@@ -1,0 +1,13 @@
+package com.training.tcs;
+
+public class MyException extends RuntimeException {
+
+}
+class MyCheckedExcepetion extends Exception{
+	
+}
+class demo {
+	public static void main(String[] args) {
+		throw new MyException();
+	}
+}

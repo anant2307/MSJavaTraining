@@ -1,0 +1,7 @@
+package com.tcs.interthreadcom;
+
+public class Inventory {
+	private int[] stock = new Int[5];
+	
+	
+ }

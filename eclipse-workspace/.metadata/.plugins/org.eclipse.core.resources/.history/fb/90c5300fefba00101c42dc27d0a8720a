@@ -1,0 +1,21 @@
+package com.tcs.strings;
+
+public class TestStrings {
+	
+	
+	public static void main(String[] args) {
+		
+		String str = new String("Hola");
+		System.out.println(str.length());
+		
+		String str1 = new String(str);
+		
+		char[] chars = {'a','p','p','l','e'};
+		String str2 = new String(chars);
+		System.out.println(str2);
+		
+		byte[] bytes = {65,69,34,32,88};
+		String str3 = new String(bytes);
+		System.out.println(str3);
+	}
+}

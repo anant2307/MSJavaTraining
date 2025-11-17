@@ -1,0 +1,82 @@
+package com.training.collection;
+
+import java.util.HashMap;
+
+public class TestMapEmp {
+	private static String sqlReadder(String sql, HashMap<Integer, Employee> empMap) {
+	    String[] words = sql.trim().split("\\s+"); // split by one or more spaces
+	    if (words.length < 6) {
+	        return "Invalid query format!";
+	    }
+
+	    String selectField = words[1]; // e.g., "*" or "salary"
+	    String conditionPart = words[words.length - 2]; // e.g., name=Priya or empno=113
+	    String conditionValue = words[words.length - 1]; // last word (handles spaces in names poorly)
+
+	    String[] conditionKeyValue = conditionPart.split("=");
+	    if (conditionKeyValue.length < 2) {
+	        return "Invalid condition!";
+	    }
+
+	    String conditionKey = conditionKeyValue[0];
+	    StringBuilder result = new StringBuilder();
+
+	    if (conditionKey.equalsIgnoreCase("empno")) {
+	        int empNo = Integer.parseInt(conditionValue);
+	        Employee emp = empMap.get(empNo);
+	        if (emp != null) {
+	            if (selectField.equals("*")) {
+	                result.append(emp.toString());
+	            } else if (selectField.equalsIgnoreCase("salary")) {
+	                result.append(emp.getSalary());
+	            } else if (selectField.equalsIgnoreCase("name")) {
+	                result.append(emp.getName());
+	            }
+	        }
+	    } else if (conditionKey.equalsIgnoreCase("name")) {
+	        String fullName = conditionValue; // For now, only last word
+	        for (Employee emp : empMap.values()) {
+	            if (emp.getName().contains(fullName)) { // partial match
+	                if (selectField.equals("*")) {
+	                    result.append(emp.toString());
+	                } else if (selectField.equalsIgnoreCase("salary")) {
+	                    result.append(emp.getSalary());
+	                } else if (selectField.equalsIgnoreCase("empno")) {
+	                    result.append(emp.getEmpNo());
+	                }
+	            }
+	        }
+	    }
+
+	    return result.length() > 0 ? result.toString() : "No match found!";
+	}
+
+	public static void main(String[] args) {
+
+		HashMap<Integer, Employee> empMap = new HashMap<>();
+
+		Employee e6 = new Employee(110, "Priya Sharma", 75000);
+		Employee e7 = new Employee(111, "Rahul Verma", 82000);
+		Employee e8 = new Employee(112, "Sneha Kapoor", 95000);
+		Employee e9 = new Employee(113, "Vikram Singh", 67000);
+		Employee e10 = new Employee(114, "Meera Nair", 88000);
+		
+		empMap.put(e6.getEmpNo(), e6);
+		empMap.put(e7.getEmpNo(), e7);
+		empMap.put(e8.getEmpNo(), e8);
+		empMap.put(e9.getEmpNo(), e9);
+		empMap.put(e10.getEmpNo(), e10);
+
+//		System.out.println(empMap.size());
+//		System.out.println(empMap);
+
+		String sql1 = "select * from empMap where name=Priya Sharma";
+		String sql2 = "select * empMap where  empno=113";
+		String sql3 = "select salary empMap where  empno=111";
+		
+		System.out.println(sqlReadder(sql1,empMap));
+
+	}
+
+
+}

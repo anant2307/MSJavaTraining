@@ -1,0 +1,15 @@
+package com.tcs.training;
+
+public class TestShapes {
+
+	public static void main(String[] args) {
+		
+		Rectangle rectangle = new Rectangle(10,5);
+		rectangle.draw(0, 0, 10, 5);
+		System.out.println("Shape: "+ rectangle.shapeName());
+		System.out.println("Area: "+ rectangle.area());
+		System.out.println("Parimeter: "+ rectangle.parimeter());
+
+	}
+
+}

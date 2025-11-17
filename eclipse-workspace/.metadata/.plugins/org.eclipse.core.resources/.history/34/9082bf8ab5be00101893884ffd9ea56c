@@ -1,0 +1,10 @@
+package com.training.tcs;
+
+public class AllProblems {
+	
+	static void m() {
+		System.out.println("m()");
+		throw new 
+	}
+	
+}

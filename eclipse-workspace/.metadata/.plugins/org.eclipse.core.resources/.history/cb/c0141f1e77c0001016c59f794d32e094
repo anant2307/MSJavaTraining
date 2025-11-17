@@ -1,0 +1,29 @@
+package com.tcs.collections;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+
+public class TestCollections {
+
+	public static void main(String[] args) {
+		
+		ArrayList list = new ArrayList<>();
+		list.add(Integer.valueOf(10));
+		list.add("String");
+		list.add(new Double(10.10));
+		list.add(Arrays.asList(1,2,3,4));
+		
+		System.out.println(list.size());
+		System.out.println(list);
+		//Collections.sort(list);
+		
+		for(Object obj : list) {
+			if(obj instanceof Integer) {
+				Integer in = (Integer)obj;
+				System.out.println(in.toHexString(in));
+			}
+		}
+	}
+
+}

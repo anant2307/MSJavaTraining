@@ -1,0 +1,69 @@
+package com.tcs.login;
+
+import java.util.Optional;
+import java.util.Scanner;
+
+public class Login {
+	
+	public static void main(String[] args) {
+		
+		LoginMethods loginMethod = new UserRegistration();
+		Scanner sc = new Scanner(System.in);
+		int count = 0;
+		boolean exit = false;
+		
+		while(!exit) {
+			System.out.println("Welcome to Login/SignUp");
+			System.out.println("1.SignUp");
+			System.out.println("2.Login");
+			System.out.println("3.Exit");
+			System.out.println("Enter You Choice:");
+			
+			int ch = sc.nextInt();
+			
+			switch(ch) {
+			case 1:
+			
+				System.out.println("Enter Username && Password: ");
+				String newUserName = sc.nextLine();
+				String newPassword = sc.nextLine();
+				boolean locked = false;
+				User user = new User(newUserName,newPassword,locked);
+				if(!loginMethod.isPresent(user)) {
+					loginMethod.passwordStrength(newPassword);
+					loginMethod.signUp(user);
+					loginMethod.printList();
+				}else {
+					System.out.println("Username is alredy presernt");
+				}	
+				break;
+			case 2:
+				System.out.println("Enter Username");
+				String username = sc.nextLine();
+				System.out.println("Enter Password");
+				String password = sc.nextLine();
+				count++;
+				boolean lock = false;
+				if(count == 3) {
+					lock = true;
+				}
+				locked = lock;
+				User OldUser = new User(username,password,lock);
+				Optional<User> validate = loginMethod.userValidation(username, password);
+				if(validate.isPresent()) {
+					System.out.println("Login....");
+				}else {
+					System.out.println("Login failed");
+				}
+				
+				break;
+			case 3:
+				exit = true;
+			default:
+				System.out.println("Invalid choice");
+			}
+			//sc.close();
+		}
+		
+	}
+}

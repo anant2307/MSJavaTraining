@@ -1,0 +1,8 @@
+package com.training.practice;
+
+public interface VendingMachineInterface {
+    abstract void displayProducts();
+    void insertCoin(int amount);
+    void Product(int productIndex);
+    
+}

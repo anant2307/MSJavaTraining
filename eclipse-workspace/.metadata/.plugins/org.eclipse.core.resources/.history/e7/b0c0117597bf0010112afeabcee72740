@@ -1,0 +1,5 @@
+package com.training.sync;
+
+public class SequenceId {
+
+}

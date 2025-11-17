@@ -1,0 +1,5 @@
+package com.tcs.practice;
+
+public interface LoginMethods {
+
+}

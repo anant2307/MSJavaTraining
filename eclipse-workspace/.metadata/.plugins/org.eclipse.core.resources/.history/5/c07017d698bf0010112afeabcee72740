@@ -1,0 +1,10 @@
+package com.training.sync;
+
+public class DBClient {
+
+	private String name;
+	
+	public DBClient(String name) {
+		this.name = name;
+	}
+}

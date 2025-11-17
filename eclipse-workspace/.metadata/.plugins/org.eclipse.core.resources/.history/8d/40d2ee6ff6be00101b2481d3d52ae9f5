@@ -1,0 +1,14 @@
+package com.training.tcs.threads;
+
+public class TestRunnable {
+	public static void main(String[] args) {
+		
+		MyRunnable myRunnable = new MyRunnable();
+		
+		Thread thread = new Thread(myRunnable);
+		Thread thread2 = new Thread(myRunnable);
+		
+		thread.start();
+		thread2.start();
+	}
+}

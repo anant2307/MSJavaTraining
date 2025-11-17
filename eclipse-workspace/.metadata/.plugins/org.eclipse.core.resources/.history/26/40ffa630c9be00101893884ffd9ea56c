@@ -1,0 +1,10 @@
+package com.training.tcs;
+
+public class TestMyException {
+	
+	public static void main(String[] args) {
+		
+		MyException ex = new MyException("cannot process request");
+		throw ex;
+	}
+}

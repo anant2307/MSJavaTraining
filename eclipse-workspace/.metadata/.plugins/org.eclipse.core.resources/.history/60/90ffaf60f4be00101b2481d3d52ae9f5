@@ -1,0 +1,22 @@
+package com.training.tcs.threads;
+
+import java.util.Iterator;
+
+public class MyThread extends Thread{
+	
+	//A thread class provides an entry point to a thread vial run() method 
+	//The run() method contains the code that constitutes the new thread
+	
+	String name;
+	MyThread(String name){
+		this.name = name;
+	}
+	@Override
+	public void run() {
+		for(int i = 0;i < 500; i++) {
+			//System.out.println("Thread is running "+ Thread.currentThread().getName()+" "+i);
+			//super.run();
+			System.out.println("Thread is running..... "+this.name+"------- "+i );
+		}
+	}
+}

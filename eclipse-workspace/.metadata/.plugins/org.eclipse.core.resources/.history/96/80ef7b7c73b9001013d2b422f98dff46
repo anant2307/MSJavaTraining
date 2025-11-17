@@ -1,0 +1,35 @@
+package com.tcs.training;
+
+public class CreateAccounts {
+	
+	public static void main(String[] args) {
+		
+		// objects are runtime affairs 
+		Account a1 = new Account();
+		a1.setAccountHolderName("Anant");
+		a1.setAccountNumber(123);
+		a1.setBalance(1000);
+		System.out.println(a1.getAccountHolderName());
+		System.out.println(a1.getBalance());
+		System.out.println(a1.getAccountNumber());
+		System.out.println(a1.toString());
+		Account a2 = new Account(111,20000,"Shukla");
+		System.out.println(a2.toString());
+		System.out.println(a2.getAccountHolderName());
+		System.out.println(a2.getBalance());
+		System.out.println(a2.getAccountNumber());
+		
+		
+		//comparing objects 
+		
+		boolean result= a1 == a2; // new object has new hash code it is checking for two same hash code 
+		System.out.println(result);
+		String s = new String("Hello");
+		//result a1 == s;
+		result = a1.equals("hello");
+		
+		
+		
+		
+	}
+}

@@ -1,0 +1,17 @@
+package com.training.sync;
+
+public class DBClient extends Thread{
+
+	private String name;
+	private SequenceId sid;
+	
+	public DBClient(String name,SequenceId sid) {
+		this.name = name;
+		this.sid = sid;
+	}
+	
+	@Override
+	public void run() {
+		sid.increment();
+	}
+}

@@ -1,0 +1,12 @@
+package com.tcs.training.records;
+
+public class TestRecords {
+	public static void main(String[] args) {
+		
+		Employee emp = new Employee(101,"Anant Shukla",70000.0);
+		System.out.println(emps);
+		System.out.println(emp.empname());
+		System.out.println(emp.empno());
+		System.out.println(emp.empslary());
+	}
+}

@@ -1,0 +1,20 @@
+package com.tcs.interthreadcom;
+
+public class Inventory {
+	
+	
+	private int[] stock = new int[5];
+	int position = 0;
+	int ITEM = 101;
+	public void producer() {
+		stock[position]= item++;
+		System.out.println(item+" produced...");
+		position++;
+	}
+	public void consumer() {
+		
+		System.out.println(stock[position]+" consumed");
+		position--;
+		
+	}
+ }

@@ -1,0 +1,22 @@
+package com.tcs.training;
+
+public enum Currency {
+	RUPEE("USD",double ammount),
+	DOLLAR("RS"),
+	BHAT("RS"),
+	EURO("RS"),
+	YEAN("RS");
+	
+	String origin;
+	double amount;
+	private Currency(String origin,double amount) {
+		this.origin = origin;
+		this.ammount = amount;
+	}
+	
+
+	public String getOrigin() {
+		return origin;
+	}
+	
+}

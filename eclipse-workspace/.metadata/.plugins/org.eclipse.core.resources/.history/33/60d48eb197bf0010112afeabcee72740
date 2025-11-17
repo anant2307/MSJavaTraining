@@ -1,0 +1,9 @@
+package com.training.sync;
+
+public class SequenceId {
+	
+	private int serialId;
+	
+	public void increment
+
+}

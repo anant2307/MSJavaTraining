@@ -1,0 +1,11 @@
+package com.tcs.login;
+
+import java.util.Optional;
+
+public interface LoginMethods {
+	
+	public abstract void signUp();
+	public abstract void passwordStrength();
+	public abstract Optional<User> userValidation(String username, String password);
+	
+}

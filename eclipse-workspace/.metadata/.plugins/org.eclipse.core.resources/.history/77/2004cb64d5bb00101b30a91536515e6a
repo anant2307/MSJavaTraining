@@ -1,0 +1,93 @@
+package com.tcs.login;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
+
+public class UserRegistration implements LoginMethods {
+	
+	User user = new User();
+	private List<User> users = new ArrayList<>();
+	
+	@Override
+	public void signUp(User user) {
+		users.add(user);
+		System.out.println("User Registered: "+ user.getUsername());
+	}
+
+	@Override
+	public void passwordStrength(String password) {
+	    boolean hasUpper = false;
+	    boolean hasLower = false;
+	    boolean hasDigit = false;
+	    boolean hasSpecial = false;
+
+	    String specialChars = "@#$%^&+=!";
+	    
+
+	    for (int i = 0; i < password.length(); i++) {
+	        char ch = password.charAt(i);
+
+	        if (!hasUpper && Character.isUpperCase(ch)) {
+	            hasUpper = true;
+	            System.out.println("Has uppercase letter: " + ch);
+	        }
+
+	        if (!hasLower && Character.isLowerCase(ch)) {
+	            hasLower = true;
+	            System.out.println("Has lowercase letter: " + ch);
+	        }
+
+	        if (!hasDigit && Character.isDigit(ch)) {
+	            hasDigit = true;
+	            System.out.println("Has digit: " + ch);
+	        }
+
+	        if (!hasSpecial && specialChars.indexOf(ch) != -1) {
+	            hasSpecial = true;
+	            System.out.println("Has special character: " + ch);
+	        }
+	    }
+
+	    if (password.length() >= 8) {
+	        System.out.println("Password length is sufficient: " + password.length());
+	    } else {
+	        System.out.println("Password is too short: " + password.length());
+	    }
+
+	    if (hasUpper && hasLower && hasDigit && hasSpecial && password.length() >= 8) {
+	        System.out.println("Password is strong.");
+	    } else {
+	        System.out.println("Password is weak.");
+	    }
+	}
+
+	@Override
+	public Optional<User> userValidation(String username, String password) {
+
+         Optional<User> validatedUser = users.stream()
+        		 						.filter(user -> user.getUsername().equals(username)
+        		 						&& user.getPassword().equals(password)
+        		 						&& !user.isLocked())
+        		 						.findFirst();
+         return validatedUser;
+	}
+	
+	@Override
+	public boolean isPresent(String userName) {
+		boolean flag = false;
+		for(int i = 0; i < users.size(); i++) {
+			if(users.get(i).getUsername().equals(userName)) {
+				flag = true;
+				break;
+			}
+		}
+		return flag;
+	}
+	
+	public void printList() {
+		System.out.println(users);
+		System.out.println(users.get(0).getUsername());
+	}
+
+}

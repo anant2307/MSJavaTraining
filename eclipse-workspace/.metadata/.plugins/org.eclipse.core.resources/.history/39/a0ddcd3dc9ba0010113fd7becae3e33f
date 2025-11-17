@@ -1,0 +1,28 @@
+package com.tcs.training;
+
+public class Rectangle implements Shape {
+	
+	
+	private double length;
+	private double breadth;
+	@Override
+	public void draw(int x, int y, int width, int height) {
+		System.out.println("Drawing Rectangle at (" + x +","+y+")with width "+width +"and height "+height);
+	}
+
+	@Override
+	public double area() {
+		return 0;
+	}
+
+	@Override
+	public double parimeter() {
+		return 0;
+	}
+
+	@Override
+	public String shapeName() {
+		return null;
+	}
+
+}
